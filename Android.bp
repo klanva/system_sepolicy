@@ -731,6 +731,7 @@ precompiled_se_policy_binary {
         "sepolicy_neverallows",
     ],
     permissive_domains_on_user_builds: [
+        "perspectived",
         "backuptool",
         "su",
     ],
@@ -778,6 +779,7 @@ se_policy_binary {
     stem: "sepolicy",
     recovery: true,
     permissive_domains_on_user_builds: [
+        "perspectived",
         "backuptool",
         "recovery",
         "su",
@@ -836,7 +838,8 @@ se_policy_binary {
     dist: {
         targets: ["sepolicy_finalize"],
     },
-    permissive_domains_on_user_builds: ["su"],
+    permissive_domains_on_user_builds: [
+        "perspectived","su"],
 }
 
 se_policy_conf {
